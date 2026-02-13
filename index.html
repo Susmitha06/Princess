@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Little Princess Theekshu 👑</title>
+
+<style>
+body {
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    font-family: 'Comic Sans MS', cursive, sans-serif;
+    background: linear-gradient(to bottom, #ffdde1, #ee9ca7);
+    overflow: hidden;
+}
+
+h1 {
+    margin-top: 30px;
+    font-size: 42px;
+    color: #ff1493;
+    text-shadow: 2px 2px white;
+}
+
+button {
+    padding: 15px 30px;
+    font-size: 20px;
+    background-color: #ff69b4;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    margin-top: 20px;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.2);
+}
+
+button:hover {
+    background-color: #ff1493;
+}
+
+#message {
+    display: none;
+    font-size: 26px;
+    color: white;
+    margin-top: 20px;
+    animation: fadeIn 2s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+.photo {
+    margin-top: 20px;
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    border: 6px solid white;
+    object-fit: cover;
+    box-shadow: 0 0 20px white;
+}
+
+/* Teddy + Balloon Container */
+.teddy-container {
+    position: absolute;
+    bottom: -250px;
+    left: 50%;
+    transform: translateX(-50%);
+    animation: floatUp 8s linear infinite;
+    text-align: center;
+}
+
+.teddy {
+    width: 150px;
+}
+
+.balloon {
+    font-size: 70px;
+    display: block;
+    margin-bottom: -15px;
+}
+
+/* Floating animation */
+@keyframes floatUp {
+    from { bottom: -250px; }
+    to { bottom: 110%; }
+}
+</style>
+</head>
+
+<body>
+
+<h1>My Little Princess Theekshu 👑💖</h1>
+
+<button onclick="showLove()">Click Me Theekshu 💕</button>
+
+<div id="message">
+    Theekshu, you are Amma’s sunshine ☀️<br>
+    You are Amma’s happiness 🌸<br>
+    You are Amma’s little princess 👑<br><br>
+    Amma loves you to the moon and back 🌙✨💖
+
+    <br><br>
+    <img src="daughter.jpg" class="photo">
+</div>
+
+<!-- Teddy Holding Balloon -->
+<div class="teddy-container">
+    <div class="balloon">🎈</div>
+    <img src="teddy.png" class="teddy">
+</div>
+
+<script>
+function showLove() {
+    document.getElementById("message").style.display = "block";
+}
+</script>
+
+</body>
+</html>
